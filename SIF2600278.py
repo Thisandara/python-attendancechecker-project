@@ -13,6 +13,7 @@ def main():
     try:
         total_classes = int(input("Enter total classes held: "))
         classes_attended = int(input("Enter classes attended: "))
+        student_course = input("Enter your course: ")
     except ValueError:
         print("Invalid input. Please enter whole numbers for class counts.")
         return
